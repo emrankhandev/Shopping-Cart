@@ -6,6 +6,43 @@ body {
     text-align: center;
 }
 
+#logged-in-view,
+#logged-out-view {
+    display: none;
+}
+
+#logged-out-view {
+    position: relative;
+    min-height: 100vh;
+}
+
+#loading-view {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.spinner {
+    width: 42px;
+    height: 42px;
+    border: 4px solid rgba(247, 246, 249, 0.15);
+    border-top-color: #4da75b;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.loading-text {
+    color: #9b9b9b;
+    font-size: 1rem;
+    margin-top: 16px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
 .container {
     display: flex;
     flex-direction: column;
@@ -68,6 +105,37 @@ input:hover {
     background-color: #77d685;
     color: #000;
     
+}
+
+.btn-demo {
+    background-color: transparent;
+    border: 2px solid #4da75b;
+    color: #4da75b;
+}
+
+.btn-demo:hover {
+    background-color: #4da75b;
+    color: #fff;
+}
+
+.credit {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    font-size: 0.8rem;
+    color: #9b9b9b;
+}
+
+.credit a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.credit a:hover,
+.credit a:focus {
+    color: #fff;
 }
 
 ul {
