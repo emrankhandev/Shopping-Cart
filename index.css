@@ -113,6 +113,22 @@ input:hover {
     color: #fff;
 }
 
+.credit {
+    margin-top: 24px;
+    font-size: 0.8rem;
+    color: #9b9b9b;
+}
+
+.credit a {
+    color: #4da75b;
+    text-decoration: none;
+}
+
+.credit a:hover {
+    color: #77d685;
+    text-decoration: underline;
+}
+
 ul {
     list-style: none;
     display: flex;
