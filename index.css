@@ -129,13 +129,13 @@ input:hover {
 
 .credit a {
     color: inherit;
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .credit a:hover,
 .credit a:focus {
     color: #fff;
-    text-decoration: underline;
 }
 
 ul {
