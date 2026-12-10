@@ -1,6 +1,7 @@
 {
   "name": "Scrim-s01kccenpt",
   "description": "https://v2.scrimba.com/s01kccenpt",
+  "type": "module",
   "scripts": {
     "start": "vite",
     "dev": "vite",

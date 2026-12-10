@@ -17,11 +17,16 @@
 </head>
 
 <body>
+    <section id="loading-view">
+        <div class="spinner" role="status" aria-label="Loading"></div>
+        <p class="loading-text">Loading…</p>
+    </section>
     <section id="logged-out-view">
         <div class="container">
             <h1>Shopping Cart 🛒</h1>
             <img src="assets/cart-green.png" alt="A yellow empty busket">
             <button id="continue-with-google" class="btn">Continue with Google</button>
+            <button id="continue-with-demo" class="btn btn-demo" hidden>Continue in Demo Mode</button>
         </div>
     </section>
     <section id="logged-in-view">
